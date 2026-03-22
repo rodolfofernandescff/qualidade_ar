@@ -1,0 +1,14 @@
+# Dependências do projeto - Monitor de Qualidade do Ar
+# =====================================================
+
+# requests: biblioteca para fazer requisições HTTP à API
+# Documentação: https://docs.python-requests.org/
+requests>=2.28.0
+
+# python-dotenv: biblioteca para carregar variáveis de ambiente de arquivo .env
+# Documentação: https://python-dotenv.readthedocs.io/
+python-dotenv>=0.20.0
+
+# streamlit: framework para criar interfaces web interativas em Python
+# Documentação: https://docs.streamlit.io/
+streamlit>=1.32.0
